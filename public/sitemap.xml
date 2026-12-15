@@ -1,30 +1,29 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://YOUR-VERCEL-URL.vercel.app/</loc>
+    <loc>https://design-space-azure.vercel.app/</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-VERCEL-URL.vercel.app/templates</loc>
+    <loc>https://design-space-azure.vercel.app/templates</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-VERCEL-URL.vercel.app/tools</loc>
+    <loc>https://design-space-azure.vercel.app/tools</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-VERCEL-URL.vercel.app/about</loc>
+    <loc>https://design-space-azure.vercel.app/about</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-VERCEL-URL.vercel.app/resources</loc>
+    <loc>https://design-space-azure.vercel.app/resources</loc>
   </url>
 
   <url>
-    <loc>https://YOUR-VERCEL-URL.vercel.app/contact</loc>
+    <loc>https://design-space-azure.vercel.app/contact</loc>
   </url>
 
 </urlset>
