@@ -1,0 +1,30 @@
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <url>
+    <loc>https://YOUR-VERCEL-URL.vercel.app/</loc>
+  </url>
+
+  <url>
+    <loc>https://YOUR-VERCEL-URL.vercel.app/templates</loc>
+  </url>
+
+  <url>
+    <loc>https://YOUR-VERCEL-URL.vercel.app/tools</loc>
+  </url>
+
+  <url>
+    <loc>https://YOUR-VERCEL-URL.vercel.app/about</loc>
+  </url>
+
+  <url>
+    <loc>https://YOUR-VERCEL-URL.vercel.app/resources</loc>
+  </url>
+
+  <url>
+    <loc>https://YOUR-VERCEL-URL.vercel.app/contact</loc>
+  </url>
+
+</urlset>
